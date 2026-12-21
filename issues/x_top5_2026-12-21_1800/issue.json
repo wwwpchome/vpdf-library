@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "2026-12-21-1100-x-top5",
+  "createdAt": "2026-12-21T11:18:00-07:00",
+  "dateLabel": {
+    "zh": "2026年12月21日 · 10:18–11:18 MST",
+    "en": "Dec 21, 2026 · 10:18–11:18 AM MST"
+  },
+  "title": {
+    "zh": "X 平台每小时 Top 5 精选",
+    "en": "Hourly Top 5 X Posts"
+  },
+  "subtitle": {
+    "zh": "Anthropic 发布模型对齐训练与评估技术综述 · Google Antigravity 登陆 iOS/Android 移动端代理 · Higgsfield AI 携手 OpenAI Voyager 发布代码生成视频基准 · NVIDIA Dynamo Sidecar 解耦开源推理引擎升级 · 探访美国机器人执行器厂商 Bimotal 供应链",
+    "en": "Anthropic Alignment Technical Overviews · Google Antigravity Live on iOS & Android · Higgsfield AI × OpenAI Voyager Code-to-Video Benchmark · NVIDIA Dynamo Sidecar Inference Containers · Bimotal U.S. Humanoid Actuator Supply Chain Tour"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "覆盖窗口：2026-12-21 10:18–11:18 MST（2026-12-21 17:18–18:18 UTC），严格筛选过去 1 小时真实原帖。",
+    "en": "Window: Dec 21, 2026, 10:18–11:18 AM MST (17:18–18:18 UTC). Curated strictly from posts published in the last hour."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "前沿实验室 · Anthropic",
+        "en": "Frontier Labs · Anthropic"
+      },
+      "title": {
+        "zh": "Anthropic 发布模型对齐训练与评估方法技术综述",
+        "en": "Anthropic Publishes Technical Overviews of Alignment Training and Evaluation"
+      },
+      "author": "Anthropic (@AnthropicAI)",
+      "sourceUrl": "https://x.com/AnthropicAI/status/2135070130212159638",
+      "summary": {
+        "zh": "Anthropic 官方发布了两份技术综述，系统介绍其如何训练大语言模型实现安全对齐，以及如何科学评估各类对齐方法的实际有效性。",
+        "en": "Anthropic published technical overviews detailing how it trains its models to be aligned and how it evaluates the effectiveness of its alignment methods."
+      },
+      "why": {
+        "zh": "前沿实验室一手公开对齐训练与评估框架，有助于理解新一代自主 AI 代理的可靠性边界与安全治理方向。",
+        "en": "Primary-source technical documentation from a frontier lab on how modern models are aligned and audited—essential context for tracking AI agent reliability."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "AI 编程代理 · Google",
+        "en": "AI Coding Agents · Google"
+      },
+      "title": {
+        "zh": "Google Antigravity 正式登陆 iOS 与 Android，支持手机端管理编程代理",
+        "en": "Google Antigravity Launches on iOS and Android for Mobile Coding Agents"
+      },
+      "author": "TestingCatalog (@testingcatalog)",
+      "sourceUrl": "https://x.com/testingcatalog/status/2135063864471429469",
+      "summary": {
+        "zh": "TestingCatalog 披露 Google Antigravity 已上线 iOS 和 Android 端，用户可直接从手机启动针对 GitHub 仓库的远程云端编程代理，或与桌面端、CLI 及 Googlebook 会话配对，随时查看代码差异、半途调整任务并审批变更。",
+        "en": "TestingCatalog reports Google Antigravity is now live on iOS and Android, letting users kick off remote cloud coding agents on GitHub repos or pair with desktop, CLI, and Googlebook sessions to inspect diffs, steer tasks mid-run, and approve changes from their phones."
+      },
+      "why": {
+        "zh": "标志着 AI 编程代理正走向移动端随身指挥，对高频使用多代理开发与自动化工作流的创作者非常实用。",
+        "en": "Signals AI coding agents moving into mobile-first supervision, letting builders kick off GitHub cloud tasks and review diffs on the go."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "AI 视频与特效 · Higgsfield × OpenAI",
+        "en": "AI Video & VFX · Higgsfield × OpenAI"
+      },
+      "title": {
+        "zh": "Higgsfield AI 成为 OpenAI Voyager 首批合作伙伴，GPT-Ada 登顶代码生成视频榜首",
+        "en": "Higgsfield AI Joins OpenAI Voyager and Benchmarks GPT-Ada #1 for Code-to-Video"
+      },
+      "author": "Higgsfield AI (@higgsfield_ai)",
+      "sourceUrl": "https://x.com/higgsfield_ai/status/2135068200744419767",
+      "summary": {
+        "zh": "Higgsfield AI 宣布成为 OpenAI Voyager 计划首批合作伙伴，共同探索 3D、电影级视频生成与视觉特效。团队在 49.5 万次研发请求中消耗超 400 亿 token 后披露，GPT-Ada 在 Higgsfield Arena 代码生成视频基准中以 1,325 分位列第一，领先 Claude Fable 5.2（991）、Claude Opus 5.5（913）与 Gemini 4 Neon（844）。",
+        "en": "Higgsfield AI announced it is one of OpenAI's first Voyager partners for 3D, cinematic video generation, and VFX. After burning 40B+ tokens across 495,000 R&D requests, it reported GPT-Ada ranks #1 for code-to-video in Higgsfield Arena at 1,325, ahead of Claude Fable 5.2 (991), Claude Opus 5.5 (913), and Gemini 4 Neon (844)."
+      },
+      "why": {
+        "zh": "来自头部 AI 视频平台的一手实测基准，对制作 AI 新闻视频与 YouTube Shorts 的工具选型极具参考价值。",
+        "en": "Direct benchmark data on AI video and VFX generation from a major creative platform—high-value context for AI news video and YouTube Shorts workflows."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "开源推理基础设施 · NVIDIA",
+        "en": "Open-Weight Inference · NVIDIA"
+      },
+      "title": {
+        "zh": "NVIDIA 推出 Dynamo Sidecar，支持 vLLM/SGLang/TensorRT-LLM 独立容器升级",
+        "en": "NVIDIA Dynamo Sidecar Decouples vLLM, SGLang, and TensorRT-LLM Upgrades"
+      },
+      "author": "NVIDIA AI (@NVIDIAAI)",
+      "sourceUrl": "https://x.com/NVIDIAAI/status/2135076458129436690",
+      "summary": {
+        "zh": "NVIDIA AI 官方介绍 NVIDIA Dynamo Sidecar 架构：开发团队可保留现有已验证的 vLLM、SGLang 或 TensorRT-LLM 容器镜像，在独立容器中运行并独立于 Dynamo 主体按需升级推理引擎。",
+        "en": "NVIDIA AI highlighted NVIDIA Dynamo Sidecar, enabling teams to keep the compatible vLLM, SGLang, or TensorRT-LLM container images they already build and test with, running and upgrading the inference engine independently of Dynamo."
+      },
+      "why": {
+        "zh": "英伟达一手推理工具更新，直接降低开源权重模型的生产部署维护成本，同时进一步巩固英伟达软件生态护城河。",
+        "en": "Primary-source inference tooling from NVIDIA that makes running and upgrading open-weight models cleaner and reinforces NVIDIA's software stack."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "人形机器人供应链 · 执行器",
+        "en": "Humanoid Robotics Supply Chain · Actuators"
+      },
+      "title": {
+        "zh": "探访美国机器人执行器厂商 Bimotal 伯克利工厂：解析磁材、模具与人形机器人供应链",
+        "en": "Bimotal Berkeley Facility Tour: U.S. Humanoid Robot Actuators, Magnets, and Supply Chain"
+      },
+      "author": "The Humanoid Hub (@TheHumanoidHub)",
+      "sourceUrl": "https://x.com/TheHumanoidHub/status/2135066482069606612",
+      "summary": {
+        "zh": "The Humanoid Hub 实地探访了位于加州伯克利的机器人执行器公司 Bimotal，并与曾在特斯拉经历六代产品从设计到量产爬坡的创始人 Toby Ricco 深度对话，剖析美国本土机器人执行器的技术权衡、模具工艺、磁铁与供应链及人形机器人应用。",
+        "en": "The Humanoid Hub toured Bimotal's Berkeley facility and interviewed founder Toby Ricco—an early Tesla veteran with six product cycles from design to production ramp—on building U.S. robot actuators, covering actuator trade-offs, tooling, magnets, supply chain, and humanoids."
+      },
+      "why": {
+        "zh": "执行器与磁材是人形机器人量产的核心成本与产能瓶颈，为跟踪机器人 ETF（562500、ROBT、KOID）提供扎实的一线硬件供应链背景。",
+        "en": "Actuators and magnets are core cost and scaling bottlenecks for humanoids—concrete hardware supply-chain context when tracking 562500, ROBT, and KOID."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
