@@ -1,10 +1,14 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-21T08:23:10Z",
+  "schema_version": 2,
+  "updated_at": "2026-12-21T09:16:40Z",
   "repo": "wwwpchome/vpdf-library",
   "pages_base_url": "https://wwwpchome.github.io/vpdf-library/",
   "raw_base_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/",
   "count": 18,
+  "formats": {
+    "standard": 1,
+    "vpdf": 17
+  },
   "issues": [
     {
       "id": "x_top5:2026-12-21:0800",
@@ -16,12 +20,37 @@
       "window": "2026-12-21T07:19:00Z to 2026-12-21T08:19:05Z (Dec 21, 12:19–1:19 AM MST)",
       "item_count": 5,
       "summary": "1. 北京人形机器人创新中心中试平台实现「机器人造机器人」 · 2. Qdrant 复盘：AI Agent 编写的基准测试如何因协同遗漏掩盖延迟 · 3. 起亚将在 CES 2027 发布首款物流机器人，并与波士顿动力 Atlas 同台亮相",
-      "filename": "2026-12-21-0100-x-top5.vpdf",
-      "path": "issues/x_top5_2026-12-21_0800/2026-12-21-0100-x-top5.vpdf",
-      "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0800/2026-12-21-0100-x-top5.vpdf",
-      "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0800/2026-12-21-0100-x-top5.vpdf",
-      "size_bytes": 2683088,
-      "sha256": "a48b2f3de31e098ff80b94d2986a82eaa40d624f1826ccbc3fc38566e6211e5b"
+      "format": "standard",
+      "path": "issues/x_top5_2026-12-21_0800/",
+      "base_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0800/",
+      "raw_base_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0800/",
+      "manifest_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0800/issue.json",
+      "raw_manifest_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0800/issue.json",
+      "markdown_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0800/issue.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0800/issue.md",
+      "html_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0800/index.html",
+      "raw_html_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0800/index.html",
+      "files": [
+        "issue.json",
+        "issue.md",
+        "index.html",
+        "assets/item_01.svg",
+        "assets/item_02.svg",
+        "assets/item_03.svg",
+        "assets/item_04.svg",
+        "assets/item_05.svg",
+        "audio/item_01_en.mp3",
+        "audio/item_01_zh.mp3",
+        "audio/item_02_en.mp3",
+        "audio/item_02_zh.mp3",
+        "audio/item_03_en.mp3",
+        "audio/item_03_zh.mp3",
+        "audio/item_04_en.mp3",
+        "audio/item_04_zh.mp3",
+        "audio/item_05_en.mp3",
+        "audio/item_05_zh.mp3"
+      ],
+      "size_bytes": 2722605
     },
     {
       "id": "x_top5:2026-12-21:0700",
@@ -38,7 +67,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0700/2026-12-21-0000-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0700/2026-12-21-0000-x-top5.vpdf",
       "size_bytes": 3370469,
-      "sha256": "e821801883851a28143bb41ec9ea5968eec43c9aab38fb34f2f47bfde4cc8d1a"
+      "sha256": "e821801883851a28143bb41ec9ea5968eec43c9aab38fb34f2f47bfde4cc8d1a",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0600",
@@ -55,7 +85,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0600/2026-12-20-2300-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0600/2026-12-20-2300-x-top5.vpdf",
       "size_bytes": 2817955,
-      "sha256": "f496bead9292ce09633ad93618df8e320babb21d3b9b58bbf5e26908c4a7a95b"
+      "sha256": "f496bead9292ce09633ad93618df8e320babb21d3b9b58bbf5e26908c4a7a95b",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0500",
@@ -72,7 +103,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0500/2026-12-20-2200-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0500/2026-12-20-2200-x-top5.vpdf",
       "size_bytes": 2849067,
-      "sha256": "c1269b989cc61ddba168ed8de51997de93fb54adb195d077959bb31e03cbbe42"
+      "sha256": "c1269b989cc61ddba168ed8de51997de93fb54adb195d077959bb31e03cbbe42",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0400",
@@ -89,7 +121,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0400/2026-12-20-2100-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0400/2026-12-20-2100-x-top5.vpdf",
       "size_bytes": 2887934,
-      "sha256": "a4456ad884eb43cb4f82c7bf5761f54e4226a1064476234714da10ad71de7df9"
+      "sha256": "a4456ad884eb43cb4f82c7bf5761f54e4226a1064476234714da10ad71de7df9",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0300",
@@ -106,7 +139,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0300/2026-12-20-2000-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0300/2026-12-20-2000-x-top5.vpdf",
       "size_bytes": 2441828,
-      "sha256": "3cec99947273be9e4b6974223bc647b15b6a2d44757edc9e40c3ddf2a64501d1"
+      "sha256": "3cec99947273be9e4b6974223bc647b15b6a2d44757edc9e40c3ddf2a64501d1",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0200",
@@ -123,7 +157,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0200/2026-12-20-1900-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0200/2026-12-20-1900-x-top5.vpdf",
       "size_bytes": 2299694,
-      "sha256": "9342a10073b9954c8a02f7064706393074d4bfc41935583e4f2798bf4ea64c4c"
+      "sha256": "9342a10073b9954c8a02f7064706393074d4bfc41935583e4f2798bf4ea64c4c",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0100",
@@ -140,7 +175,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0100/2026-12-20-1800-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0100/2026-12-20-1800-x-top5.vpdf",
       "size_bytes": 2651627,
-      "sha256": "923b94e99689ab0b45fe2d82a777464d45f5fa4d168eb42871f2a5ac9f762ed7"
+      "sha256": "923b94e99689ab0b45fe2d82a777464d45f5fa4d168eb42871f2a5ac9f762ed7",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-21:0000",
@@ -157,7 +193,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0000/2026-12-20-1700-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0000/2026-12-20-1700-x-top5.vpdf",
       "size_bytes": 2656984,
-      "sha256": "cf4548e2898560be86b72c378871f35f235e317d135fd5a5b5e0affe36a36f3a"
+      "sha256": "cf4548e2898560be86b72c378871f35f235e317d135fd5a5b5e0affe36a36f3a",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:2300",
@@ -174,7 +211,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_2300/2026-12-20-1600-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_2300/2026-12-20-1600-x-top5.vpdf",
       "size_bytes": 2908478,
-      "sha256": "7ee739a0fa0677c14ea1827feeef81c55c7a85a111a93ad847515c8f4743c2ac"
+      "sha256": "7ee739a0fa0677c14ea1827feeef81c55c7a85a111a93ad847515c8f4743c2ac",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:2200",
@@ -191,7 +229,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_2200/2026-12-20-1500-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_2200/2026-12-20-1500-x-top5.vpdf",
       "size_bytes": 2953051,
-      "sha256": "a0ccc6a005ccc24fea9194537de0a53430f51c18c2f6d8199069032669466a71"
+      "sha256": "a0ccc6a005ccc24fea9194537de0a53430f51c18c2f6d8199069032669466a71",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:2100",
@@ -208,7 +247,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_2100/2026-12-20-1400-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_2100/2026-12-20-1400-x-top5.vpdf",
       "size_bytes": 2397139,
-      "sha256": "304dd7ac3c8d1c6711f5c18ab42162463d457dbede80669892b3bd97d7005689"
+      "sha256": "304dd7ac3c8d1c6711f5c18ab42162463d457dbede80669892b3bd97d7005689",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:2000",
@@ -225,7 +265,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_2000/2026-12-20-1300-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_2000/2026-12-20-1300-x-top5.vpdf",
       "size_bytes": 3253633,
-      "sha256": "63fefab833da6fd296313d16de3688b4e333253dc32d9cda5d29011bb41a08bc"
+      "sha256": "63fefab833da6fd296313d16de3688b4e333253dc32d9cda5d29011bb41a08bc",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:1900",
@@ -242,7 +283,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_1900/2026-12-20-1200-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_1900/2026-12-20-1200-x-top5.vpdf",
       "size_bytes": 2742659,
-      "sha256": "8465a89896f8284d0498d386ada6dfc43160a852b503e2d33fc6bf00e2d3362e"
+      "sha256": "8465a89896f8284d0498d386ada6dfc43160a852b503e2d33fc6bf00e2d3362e",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:1800",
@@ -259,7 +301,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_1800/2026-12-20-1100-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_1800/2026-12-20-1100-x-top5.vpdf",
       "size_bytes": 3285136,
-      "sha256": "e0da510f3e147c5b5ca320697044d033afeb01bc02676e73a9397607efa4a042"
+      "sha256": "e0da510f3e147c5b5ca320697044d033afeb01bc02676e73a9397607efa4a042",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:1700",
@@ -276,7 +319,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_1700/2026-12-20-1000-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_1700/2026-12-20-1000-x-top5.vpdf",
       "size_bytes": 2495830,
-      "sha256": "2dd7bc568a234c9720bbcb6a2fce146cb22a39aa6455dd3f351fce4aab3abbeb"
+      "sha256": "2dd7bc568a234c9720bbcb6a2fce146cb22a39aa6455dd3f351fce4aab3abbeb",
+      "format": "vpdf"
     },
     {
       "id": "x_top5:2026-12-20:0400",
@@ -293,7 +337,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-20_0400/2026-12-19-2100-x-top5.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-20_0400/2026-12-19-2100-x-top5.vpdf",
       "size_bytes": 2330640,
-      "sha256": "81df680d58e4d28d2c98c8cf75753bcc48db98e908262658d22ac0638f554968"
+      "sha256": "81df680d58e4d28d2c98c8cf75753bcc48db98e908262658d22ac0638f554968",
+      "format": "vpdf"
     },
     {
       "id": "top10_pdf:2026-12-19:1700",
@@ -310,7 +355,8 @@
       "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/top10_pdf_2026-12-19_1700/top10-digest-2026-12-19-1700-bilingual.vpdf",
       "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/top10_pdf_2026-12-19_1700/top10-digest-2026-12-19-1700-bilingual.vpdf",
       "size_bytes": 4961007,
-      "sha256": "2ae521200a12d92a4d1905e26c117bfedda3868c7aa66b3aae0452baf2d2f531"
+      "sha256": "2ae521200a12d92a4d1905e26c117bfedda3868c7aa66b3aae0452baf2d2f531",
+      "format": "vpdf"
     }
   ]
 }

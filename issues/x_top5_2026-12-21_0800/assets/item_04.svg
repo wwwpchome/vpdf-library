@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" rx="18" fill="#0f172a"/>
+  <text x="48" y="62" fill="#34d399" font-family="system-ui,sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">OPEN-WEIGHT MODEL · GOOGLE DEEPMIND</text>
+  <text x="48" y="104" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="29" font-weight="800">EmbeddingGemma for Biomedicine</text>
+  <rect x="48" y="142" width="215" height="195" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="72" y="182" fill="#6ee7b7" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Modalities</text>
+  <text x="72" y="220" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16">• Medical Images</text>
+  <text x="72" y="256" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16">• Clinical Text</text>
+  <text x="72" y="292" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16">• Single-Cell Data</text>
+  <rect x="292" y="142" width="215" height="195" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="316" y="182" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Model Specs</text>
+  <text x="316" y="222" fill="#ffffff" font-family="system-ui,sans-serif" font-size="24" font-weight="800">270M / 440M</text>
+  <text x="316" y="252" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="14">Text / Text + Image</text>
+  <text x="316" y="294" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="18" font-weight="700">8,192 Context</text>
+  <rect x="536" y="142" width="216" height="195" rx="14" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+  <text x="560" y="182" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Local Runtimes</text>
+  <text x="560" y="220" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16">• Hugging Face</text>
+  <text x="560" y="256" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16">• vLLM</text>
+  <text x="560" y="292" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16">• Ollama (Local GPU)</text>
+  <text x="48" y="384" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14">Source: @devtoolboxnews · Compact open-weight biomedical embeddings from Google DeepMind</text>
+</svg>
