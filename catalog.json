@@ -1,11 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:30:49Z",
+  "updated_at": "2026-12-21T08:23:10Z",
   "repo": "wwwpchome/vpdf-library",
   "pages_base_url": "https://wwwpchome.github.io/vpdf-library/",
   "raw_base_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/",
-  "count": 17,
+  "count": 18,
   "issues": [
+    {
+      "id": "x_top5:2026-12-21:0800",
+      "slug": "x_top5_2026-12-21_0800",
+      "title": "每日 X 精选 5 帖 / Top 5 X Posts · Dec 21, 2026 · 12:19–1:19 AM MST",
+      "category": "x_top5",
+      "published_at": "2026-12-21T08:00:00Z",
+      "date": "2026-12-21",
+      "window": "2026-12-21T07:19:00Z to 2026-12-21T08:19:05Z (Dec 21, 12:19–1:19 AM MST)",
+      "item_count": 5,
+      "summary": "1. 北京人形机器人创新中心中试平台实现「机器人造机器人」 · 2. Qdrant 复盘：AI Agent 编写的基准测试如何因协同遗漏掩盖延迟 · 3. 起亚将在 CES 2027 发布首款物流机器人，并与波士顿动力 Atlas 同台亮相",
+      "filename": "2026-12-21-0100-x-top5.vpdf",
+      "path": "issues/x_top5_2026-12-21_0800/2026-12-21-0100-x-top5.vpdf",
+      "vpdf_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-21_0800/2026-12-21-0100-x-top5.vpdf",
+      "raw_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-21_0800/2026-12-21-0100-x-top5.vpdf",
+      "size_bytes": 2683088,
+      "sha256": "a48b2f3de31e098ff80b94d2986a82eaa40d624f1826ccbc3fc38566e6211e5b"
+    },
     {
       "id": "x_top5:2026-12-21:0700",
       "slug": "x_top5_2026-12-21_0700",
