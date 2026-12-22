@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "2026-12-21-1900-x-top5",
+  "createdAt": "2026-12-21T19:14:15-07:00",
+  "dateLabel": {
+    "zh": "2026年12月21日 · 18:14–19:14 MST",
+    "en": "Dec 21, 2026 · 6:14 PM–7:14 PM MST"
+  },
+  "title": {
+    "zh": "X 平台每小时 Top 5 精选",
+    "en": "Hourly Top 5 X Posts"
+  },
+  "subtitle": {
+    "zh": "Anthropic 纳入纳指 100 首日下跌 · Claude Opus 5.6 登顶并新增预训练拒绝分类器 · 印度股市靠“反 AI 交易”收复年内跌幅 · Kimi K3.2 Flash 智能体跑分与低价开源预期 · 台湾机器人供应链行情",
+    "en": "Anthropic Nasdaq 100 Debut Drop · Claude Opus 5.6 #1 & Pretraining Policy · India's 'Anti-AI Trade' · Kimi K3.2 Flash Agent Benchmarks · Taiwan Humanoid Supply-Chain Rally"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "覆盖窗口：2026-12-21 18:14–19:14 MST（2026-12-22 01:14–02:14 UTC），严格筛选过去 1 小时真实原帖。",
+    "en": "Window: 2026-12-21 6:14 PM–7:14 PM MST (01:14–02:14 UTC), strictly curated from original posts in the past hour."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "AI 市场 · 芯片与大盘",
+        "en": "AI Markets · Chips & Equities"
+      },
+      "title": {
+        "zh": "Anthropic（$ANT）纳入纳指 100 首日收跌 4.2%，谷歌因 Gemini Helium 领涨标普，芯片设备股承压",
+        "en": "Anthropic ($ANT) Drops 4.2% in Nasdaq 100 Debut While $GOOGL Rallies on Gemini Helium and Chip Equipment Slips"
+      },
+      "author": "Kalshi Finance (@Kalshi_Finance)",
+      "sourceUrl": "https://x.com/Kalshi_Finance/status/2135182396378988865",
+      "summary": {
+        "zh": "Kalshi Finance 汇总当日美股收盘行情：Anthropic（$ANT）纳入纳斯达克 100 首日收跌 4.2% 至 148.50 美元，盘中一度跌近 11.9%，估值回落至 2 万亿美元以下；谷歌（$GOOGL）因新模型 Gemini Helium 获好评大涨 2.7% 领涨标普 500；芯片设备股（$AMAT 跌 3.2%、$LRCX 跌 3.1%、$AMD 跌 1.5%）在美国众议院对华出口管制法案表决前走弱。",
+        "en": "Kalshi Finance recaps Monday's market action: Anthropic ($ANT) fell 4.2% to $148.50 in its Nasdaq 100 debut after dropping as much as 11.9% intraday, pulling its valuation back below $2 trillion; $GOOGL led the S&P 500 up 2.7% on praise for Google's Gemini Helium model; and chip-equipment stocks ($AMAT -3.2%, $LRCX -3.1%, $AMD -1.5%) slid ahead of the U.S. House China export-control vote."
+      },
+      "why": {
+        "zh": "把模型发布、芯片出口政策与美股科技巨头走势串联在一起，提供清晰的 AI 板块投资事实背景，也很适合作为 AI 新闻短视频的开场盘点。",
+        "en": "Links AI model launches and U.S. chip export-control votes directly to megacap tech and semiconductor moves—crisp factual investing context and a strong AI news Short hook."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "AI 模型 · Anthropic",
+        "en": "AI Models · Anthropic"
+      },
+      "title": {
+        "zh": "Claude Opus 5.6 维持原价登顶 Artificial Analysis 榜首（65 分），同时新增拒绝 LLM 预训练协助的分类器",
+        "en": "Claude Opus 5.6 Hits #1 on Artificial Analysis (65) at Flat Pricing, Adds LLM Pretraining Refusal Classifier"
+      },
+      "author": "TBV (@tbvxyz)",
+      "sourceUrl": "https://x.com/tbvxyz/status/2135193576451768604",
+      "summary": {
+        "zh": "TBV 指出，Claude Opus 5.6 维持每百万输入/输出 token 4 美元/20 美元的原价，并以 65 分登顶 Artificial Analysis 智能指数榜首；但细则显示，新加入的分类器会拒绝协助大语言模型预训练相关请求，并将其路由至旧版模型，凸显单一模型供应商的策略依赖风险。",
+        "en": "TBV notes that Claude Opus 5.6 launched at the same $4/$20 per million input/output token price and took #1 on Artificial Analysis's Intelligence Index with 65 points, while introducing a classifier that declines LLM pretraining requests and routes them to older models—highlighting single-vendor policy risk."
+      },
+      "why": {
+        "zh": "既说明了前沿模型“加量不加价”的成本趋势，也点出了闭源模型政策边界对研发者的影响，推动团队布局多模型路由与开源权重方案。",
+        "en": "Highlights both frontier model economics and emerging vendor-policy dependency risk, reinforcing why builders are adding multi-model routing and open-weight fallbacks."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "全球市场 · AI 轮动",
+        "en": "Global Markets · AI Rotation"
+      },
+      "title": {
+        "zh": "《金融时报》：印度股市借“反 AI 交易”收复年内全部跌幅",
+        "en": "Financial Times: Indian Stocks Reverse All of This Year's Losses on the 'Anti-AI Trade'"
+      },
+      "author": "Financial Times (@FT)",
+      "sourceUrl": "https://x.com/FT/status/2135191811232555046",
+      "summary": {
+        "zh": "《金融时报》报道称，随着资金在“反 AI 交易”逻辑下轮动配置，印度股市已悉数收复今年以来的全部跌幅。",
+        "en": "The Financial Times reports that Indian equities have reversed all of this year's losses on the back of the 'anti-AI trade.'"
+      },
+      "why": {
+        "zh": "提供全球资金围绕 AI 估值轮动的一手宏观事实背景，有助于从更广的市场视角观察 AI 与科技板块的资金流向。",
+        "en": "Primary macro-market context showing how global equity flows are rotating around AI valuations rather than moving strictly one way."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "开源模型 · AI 智能体",
+        "en": "Open-Weight · AI Agents"
+      },
+      "title": {
+        "zh": "Kimi K3.2 Flash 定价 0.30/1.20 美元，4 项 Agent 基准超越 Claude Opus 5.5 且即将开源权重",
+        "en": "Kimi K3.2 Flash ($0.30/$1.20) Beats Claude Opus 5.5 on 4 Agent Benchmarks With Open Weights Coming"
+      },
+      "author": "Binkg (@dummerspast39)",
+      "sourceUrl": "https://x.com/dummerspast39/status/2135195494095737038",
+      "summary": {
+        "zh": "Binkg 总结 Kimi 小尺寸模型 K3.2 Flash 表现：每百万 token 输入 0.30 美元、输出 1.20 美元，在 4 项智能体基准上超越 Claude Opus 5.5，33 项中有 29 项胜过 DeepSeek V4.1 Flash、32 项中有 10 项胜过 GPT 6.2 Sol（编程仍不及 Opus），且开源权重预计在未来几周发布。",
+        "en": "Binkg highlights Moonshot's small model Kimi K3.2 Flash at $0.30/$1.20 per million tokens: it beats Claude Opus 5.5 on 4 agent benchmarks, tops DeepSeek V4.1 Flash on 29 of 33 and GPT 6.2 Sol on 10 of 32 (while trailing Opus in coding), with open weights expected in the coming weeks."
+      },
+      "why": {
+        "zh": "高性价比且即将开源的智能体小模型，直接适用于搭建低成本 AI 新闻自动化工作流、短视频脚本流水线与 API 应用。",
+        "en": "Low-cost, upcoming open-weight agent models directly matter for automating AI news/video workflows and high-volume API pipelines without frontier token bills."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "人形机器人 · 产业链行情",
+        "en": "Humanoids · Supply Chain"
+      },
+      "title": {
+        "zh": "台湾机器人概念股连日走强：梳理与英伟达、AMD 及北美人形机器人厂商相关的供应链标的",
+        "en": "Taiwan Robotics Rally: Tracking Supply-Chain Stocks Tied to NVIDIA, AMD, and North American Humanoid Makers"
+      },
+      "author": "StatementDog | AI & Tech Supply Chains (@statementdog)",
+      "sourceUrl": "https://x.com/statementdog/status/2135183594423476668",
+      "summary": {
+        "zh": "StatementDog 梳理台湾股市近几日的机器人板块上涨行情，聚焦与英伟达（NVIDIA）、AMD 及北美人形机器人厂商存在供应链关联的公司股价表现。",
+        "en": "StatementDog tracks Taiwan's multi-day robotics stock rally, highlighting recent moves across supply-chain companies linked to NVIDIA, AMD, and North American humanoid robot makers."
+      },
+      "why": {
+        "zh": "紧贴人形机器人硬件供应链与区域市场资金动向，为你跟踪 ROBT、KOID 及机器人 ETF（562500）等产业链主题提供实时事实参考。",
+        "en": "Direct humanoid and robotics supply-chain equity context relevant to tracking robotics themes alongside ROBT, KOID, and 562500."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
