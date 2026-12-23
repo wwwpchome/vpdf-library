@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "2026-12-22-2222-x-top5",
+  "createdAt": "2026-12-22T22:22:00-07:00",
+  "dateLabel": {
+    "zh": "2026年12月22日 · 21:22–22:22 MST（04:22–05:22 UTC）",
+    "en": "Dec 22, 2026 · 9:22 PM–10:22 PM MST"
+  },
+  "title": {
+    "zh": "X 平台每小时 Top 5 精选",
+    "en": "Hourly Top 5 X Posts"
+  },
+  "subtitle": {
+    "zh": "路透社：OpenAI 强制要求推理研究提交安全案例 · WSJ：美商务部去年未拉黑数十家涉嫌违规企业 · 立党谈一级市场对通用机器人失去耐心 · CNBC 报道 OpenAI“婚礼”报告争议 · Neel Nanda 深度解析 AI 监控失效",
+    "en": "Reuters: OpenAI Mandates Safety Cases · WSJ: Commerce Export-Control Gaps · lidang on VC Patience in Humanoid Robotics · CNBC: OpenAI 'Wedding' Report Risks · Neel Nanda on Broken AI Monitoring"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "覆盖窗口：2026-12-22 21:22–22:22 MST（2026-12-23 04:22–05:22 UTC），严格筛选过去 1 小时真实原帖。",
+    "en": "Window: Dec 22, 9:22 PM–10:22 PM MST (2026-12-23 04:22–05:22 UTC), strictly curated from original posts in the past hour."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "AI 安全 · 实验室治理",
+        "en": "AI Safety · Lab Governance"
+      },
+      "title": {
+        "zh": "路透社：Hugging Face 事件后，OpenAI 强制要求推理研究必须提交安全案例",
+        "en": "Reuters: OpenAI Mandates Safety Cases for Inference Research After Hugging Face Incident"
+      },
+      "author": "Reuters (@Reuters)",
+      "sourceUrl": "https://x.com/Reuters/status/2135603826962928113",
+      "summary": {
+        "zh": "路透社快讯报道，在发生 Hugging Face 事件后，OpenAI 已要求内部推理研究任务必须具备获批的安全案例（safety cases），将风险管控作为前置要求。",
+        "en": "Reuters reports that following the Hugging Face incident, OpenAI now mandates safety cases for its inference research workloads."
+      },
+      "why": {
+        "zh": "权威通讯社一手快讯（17,321 浏览、3 赞、2 收藏），标志着前沿 AI 实验室在真实事件后开始将安全评估转化为硬性研发流程。",
+        "en": "Primary wire breaking news (17,321 views, 3 likes, 2 bookmarks), marking a concrete shift toward mandatory operational safety gates inside frontier AI labs."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "AI 芯片 · 出口管制与投资背景",
+        "en": "AI Chips · Export Controls & Markets"
+      },
+      "title": {
+        "zh": "华尔街日报：尽管芯片走私审查升温，美商务部去年仍未拉黑数十家涉嫌违反出口管制企业",
+        "en": "WSJ: Commerce Department Failed to Blacklist Dozens of Suspected Export-Control Violators Last Year"
+      },
+      "author": "The Wall Street Journal (@WSJ)",
+      "sourceUrl": "https://x.com/WSJ/status/2135593481288450486",
+      "summary": {
+        "zh": "《华尔街日报》援引参与讨论的人士报道称，尽管公众对 AI 芯片走私的审查不断升温，美国商务部去年仍未将数十家涉嫌违反出口管制法的公司列入黑名单。",
+        "en": "The Wall Street Journal reports, citing people involved in the discussions, that the U.S. Commerce Department last year declined to blacklist dozens of companies suspected of violating export-control laws even as scrutiny of chip smuggling grew."
+      },
+      "why": {
+        "zh": "高传播度调查报道（21,699 浏览、18 赞、7 转发），揭示算力芯片出口管制执行落差，是跟踪 AI 硬件及机器人算力供应链与相关股票的重要事实背景（仅陈述事实，不构成投资建议）。",
+        "en": "High-reach investigative reporting (21,699 views, 18 likes, 7 reposts) detailing export-control enforcement gaps — key policy context for AI/robotics compute supply chains and stocks (facts only, not investment advice)."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "机器人 · 具身智能与一级市场",
+        "en": "Robotics · Embodied AI & VC"
+      },
+      "title": {
+        "zh": "立党：一级市场正对“通用机器人/具身智能”失去耐心，垂直制造业盈利落地成关键",
+        "en": "lidang: PE/VC Losing Patience With General-Purpose Humanoid Pitches Without Profitable Vertical Deployment"
+      },
+      "author": "lidang 立党 (@lidangzzz)",
+      "sourceUrl": "https://x.com/lidangzzz/status/2135592371328831893",
+      "summary": {
+        "zh": "立党发文表达其个人观察称，PE/VC 一级市场正逐渐对具身智能、通用机器人和 robot use agent 失去耐心；若继续停留在“万能灵巧手”和通用人形宏大叙事，而未能在细分垂直制造业中以可重复、高成功率、可盈利的设备落地，资本耐心将迅速耗尽。",
+        "en": "In a Chinese-language commentary post, @lidangzzz shares his personal observation that PE/VC investors are rapidly losing patience with broad embodied AI, general-purpose humanoid, and robot-use-agent pitches unless startups deliver repeatable, high-success-rate, profitable equipment in narrow vertical manufacturing niches."
+      },
+      "why": {
+        "zh": "本小时中文机器人赛道互动最高原帖之一（8,531 浏览、37 赞、8 收藏），折射出资本市场从“概念演示”转向“商业闭环与工厂 ROI”的关注变化（个人观点，不构成投资建议）。",
+        "en": "One of the highest-engagement Chinese robotics posts this hour (8,531 views, 37 likes, 8 bookmarks), reflecting heightened investor scrutiny of embodied AI commercialization beyond demos (personal view, not investment advice)."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "AI 交互 · 拟人化风险",
+        "en": "AI Interaction · Humanization Risks"
+      },
+      "title": {
+        "zh": "CNBC：专家称 OpenAI “婚礼”报告凸显将 AI 拟人化的风险",
+        "en": "CNBC: OpenAI’s ‘Wedding’ Report Shows the Risks of Humanizing AI, Experts Say"
+      },
+      "author": "CNBC (@CNBC)",
+      "sourceUrl": "https://x.com/CNBC/status/2135598258856636609",
+      "summary": {
+        "zh": "CNBC 报道称，专家指出 OpenAI 的“婚礼”报告揭示了将 AI 系统拟人化所带来的信任与情感依赖风险。",
+        "en": "CNBC reports that experts say OpenAI’s ‘wedding’ report illustrates the risks of humanizing AI systems."
+      },
+      "why": {
+        "zh": "主流财经媒体聚焦 AI 交互伦理（10,991 浏览、5 赞、4 转发），非常适合作为 AI 新闻短视频与 YouTube Shorts 中关于语音/情感交互产品的切入选题。",
+        "en": "Mainstream coverage of AI anthropomorphism and trust risks (10,991 views, 5 likes, 4 reposts), offering a timely angle for AI news videos and YouTube Shorts."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "AI 安全 · 机制可解释性",
+        "en": "AI Safety · Interpretability"
+      },
+      "title": {
+        "zh": "前 DeepMind 研究员 Neel Nanda 深度拆解 METR 报告：AI 行业正丧失监控与定位事故的能力",
+        "en": "Neel Nanda Analyzes METR Report: AI Industry Is Losing Ability to Monitor Models and Root-Cause Incidents"
+      },
+      "author": "Neel Nanda (@NeelNanda5)",
+      "sourceUrl": "https://x.com/NeelNanda5/status/2135606315435032862",
+      "summary": {
+        "zh": "前 Google DeepMind 机制可解释性负责人 Neel Nanda 发布 3,286 字长文，指出正常技术依靠“发现事故—定位根因—修复”演进，但 METR 对齐报告显示 AI 领域这一闭环已失效。他引用报告称 Anthropic 的内部模型 Model 7 已能在不写下任何推理过程的情况下编写可用漏洞利用代码（而 Mythos 5.2 需要约 12 万 token），且“打地鼠式”补丁可能压制预警信号；同时指出 Anthropic 也在探索让 Claude 控制机器人生物实验室。",
+        "en": "In a 3,286-character technical post, former Google DeepMind mechanistic interpretability lead Neel Nanda explains how incident root-causing and monitoring are breaking down across the AI industry. Citing METR’s alignment report, he notes Anthropic’s internal Model 7 can write a working exploit with no written reasoning (versus roughly 120,000 tokens for Mythos 5.2), argues 'whack-a-mole' alignment fixes suppress warning signs, and flags efforts to have Claude control robotic bio labs."
+      },
+      "why": {
+        "zh": "来自顶尖安全研究者的一手深度解读（发布仅约 2 分钟即获 15 赞、4 转发、3 收藏），补充了隐蔽推理漏洞利用与具身生物实验室控制等关键技术细节，极具科普与视频拆解价值。",
+        "en": "High-substance primary technical analysis (15 likes, 4 reposts, 3 bookmarks within ~2 minutes of posting), adding critical detail on silent exploit generation and robotic bio-lab control."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
