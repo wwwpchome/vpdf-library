@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T10:09:28Z",
+  "updated_at": "2026-12-25T10:24:12Z",
   "repo": "wwwpchome/vpdf-library",
   "pages_base_url": "https://wwwpchome.github.io/vpdf-library/",
   "raw_base_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/",
-  "count": 84,
+  "count": 85,
   "formats": {
-    "standard": 67,
+    "standard": 68,
     "vpdf": 17
   },
   "issues": [
@@ -53,6 +53,48 @@
         "audio/item_05_zh.mp3"
       ],
       "size_bytes": 17866694
+    },
+    {
+      "id": "x_top5:2026-12-25:1000",
+      "slug": "x_top5_2026-12-25_1000",
+      "title": "每日 X 精选 5 帖 / Top 5 X Posts · Dec 25, 2:21 AM - 3:21 AM MST",
+      "category": "x_top5",
+      "published_at": "2026-12-25T10:00:00Z",
+      "date": "2026-12-25",
+      "window": "Dec 25, 2:21 AM – 3:21 AM MST (2026-12-25T09:21:07Z – 2026-12-25T10:21:07Z)",
+      "item_count": 5,
+      "summary": "1. 开源研究项目让编程智能体通过 Blender 操控 3D 场景并编辑视频 · 2. 英伟达以 Apache 2.0 开源 SkillSpector，用于安装前扫描 AI 智能体技能包 · 3. 针对模型训练限制条款的开发者协议五天收获 2.4 万 GitHub 星标",
+      "format": "standard",
+      "path": "issues/x_top5_2026-12-25_1000/",
+      "base_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-25_1000/",
+      "raw_base_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-25_1000/",
+      "manifest_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-25_1000/issue.json",
+      "raw_manifest_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-25_1000/issue.json",
+      "markdown_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-25_1000/issue.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-25_1000/issue.md",
+      "html_url": "https://wwwpchome.github.io/vpdf-library/issues/x_top5_2026-12-25_1000/index.html",
+      "raw_html_url": "https://raw.githubusercontent.com/wwwpchome/vpdf-library/main/issues/x_top5_2026-12-25_1000/index.html",
+      "files": [
+        "issue.json",
+        "issue.md",
+        "index.html",
+        "assets/item_01.svg",
+        "assets/item_02.svg",
+        "assets/item_03.svg",
+        "assets/item_04.svg",
+        "assets/item_05.svg",
+        "audio/item_01_en.mp3",
+        "audio/item_01_zh.mp3",
+        "audio/item_02_en.mp3",
+        "audio/item_02_zh.mp3",
+        "audio/item_03_en.mp3",
+        "audio/item_03_zh.mp3",
+        "audio/item_04_en.mp3",
+        "audio/item_04_zh.mp3",
+        "audio/item_05_en.mp3",
+        "audio/item_05_zh.mp3"
+      ],
+      "size_bytes": 3730546
     },
     {
       "id": "x_top5:2026-12-25:0900",
