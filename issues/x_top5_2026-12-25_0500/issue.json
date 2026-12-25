@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "2026-12-24-2221-x-top5",
+  "createdAt": "2026-12-25T05:21:08.233Z",
+  "dateLabel": {
+    "zh": "2026年12月24日 21:21 - 22:21 MST（04:21-05:21 UTC）",
+    "en": "Dec 24, 9:21 PM - 10:21 PM MST"
+  },
+  "title": {
+    "zh": "X 平台每小时 Top 5 精选",
+    "en": "Hourly Top 5 X Posts"
+  },
+  "subtitle": {
+    "zh": "腾讯拆解独立 AI 实验室 · 北京亦庄天工 3.0 机器人装配产线 · 新加坡拟起诉 Megaspeed 涉芯片走私 · 印度 RDI 基金 121.4 亿卢比投向 AI 与机器人 · 日本 23 亿美元太平洋稀土计划",
+    "en": "Tencent Dismantles Standalone AI Labs · Beijing Yizhuang Tiangong 3.0 Robot Assembly · Singapore Megaspeed Nvidia Chip Charges · India ₹1,214 Cr RDI Deep-Tech Funding · Japan $2.3B Rare Earth Push"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "统计窗口：2026年12月24日 21:21 - 22:21 MST（04:21-05:21 UTC），严格筛选自过去 1 小时内的真实原帖，每条主题仅选一条，并剔除历史已推送链接。投资相关内容仅陈述事实，不构成投资建议。",
+    "en": "Window: Dec 24, 9:21 PM - 10:21 PM MST (2026-12-25T04:21:08Z - 2026-12-25T05:21:08Z), strictly selected from original posts in the last 1 hour, deduplicated against prior issues. Market context is factual only, not investment advice."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "AI 大厂组织 · 研发重组",
+        "en": "AI Labs · Org Restructuring"
+      },
+      "title": {
+        "zh": "腾讯拆解独立 AI 实验室：优图实验室并入云业务，此前 AI Lab 已于 3 月解散",
+        "en": "Tencent Dismantles Standalone AI Labs: YouTu Lab Moves Into Cloud After AI Lab Disbanded in March"
+      },
+      "author": "Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2136322292787638568",
+      "summary": {
+        "zh": "Rohan Paul 汇总称，腾讯继今年 3 月解散 AI Lab（部分人员转入混元团队）后，现正将优图实验室（YouTu Lab）并入云业务及其他部门，理由是大模型快速进展改变了研究需求，需要让研发与业务处于同一组织内。相关调整亦见新浪科技 12 月 24 日报道。",
+        "en": "Rohan Paul reports Tencent is dismantling its standalone AI labs: after disbanding AI Lab in March (with some staff joining Hunyuan), YouTu Lab is now moving into the cloud business and other departments. The company cites rapid progress in large models requiring research and business to sit in the same organization."
+      },
+      "why": {
+        "zh": "大型 AI 实验室从独立研究院转向产品线一体化是行业重要信号，有助于跟踪中文大模型与云端 AI 商业化节奏，也适合作为 AI 新闻短视频的产业对比选题。",
+        "en": "Signals how major AI labs are folding standalone research into product lines—useful context for Chinese LLM/cloud competition and a sharp angle for an AI news Short."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "人形机器人 · 智能制造",
+        "en": "Humanoid Robotics · Manufacturing"
+      },
+      "title": {
+        "zh": "北京亦庄产线演示“机器人造机器人”：天轶为天工 3.0 完成 7 项精密装配",
+        "en": "Beijing Yizhuang Line Shows Robots Assembling Robots: Tianyi Performs 7 Precision Steps on Tiangong 3.0"
+      },
+      "author": "金融世界 Financial World (@FinWorld)",
+      "sourceUrl": "https://x.com/FinWorld/status/2136319050091520286",
+      "summary": {
+        "zh": "帖文及所附 16 秒视频称，在北京亦庄产线上，机器人“天轶”为人形机器人“天工 3.0”完成装芯片、压轴承、插航空插头、装电池等 7 项精密工序，规划年产能 5,000 台（约一小时一台），并将装配数据回流用于训练模型。",
+        "en": "Post and 16-second video report that on a Beijing Yizhuang production line, the Tianyi robot performs 7 precision assembly tasks on the Tiangong 3.0 humanoid—installing chips, pressing bearings, plugging aviation connectors, and fitting batteries—with planned capacity of 5,000 units/year (~1/hour) and assembly data fed back into model training."
+      },
+      "why": {
+        "zh": "具身智能量产与数据闭环进入产线验证阶段，直接关联人形机器人产业链及 562500 / ROBT / KOID 等标的的行业基本面（仅陈述事实，不构成投资建议），视频素材也极具 Shorts 传播性。",
+        "en": "Direct look at humanoid manufacturing scale and closed-loop data collection—factual industry context for robotics ETFs (562500, ROBT, KOID) and strong visual material for a robotics Short."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "AI 芯片出口 · 监管执法",
+        "en": "AI Chip Export Controls · Enforcement"
+      },
+      "title": {
+        "zh": "新加坡将起诉云厂商 Megaspeed，指控其涉处理走私英伟达高端芯片犯罪所得",
+        "en": "Singapore to Charge Megaspeed Over Proceeds Linked to Alleged Nvidia Chip Smuggling to China"
+      },
+      "author": "The Jerusalem Post (@Jerusalem_Post)",
+      "sourceUrl": "https://x.com/Jerusalem_Post/status/2136319185642832313",
+      "summary": {
+        "zh": "《耶路撒冷邮报》报道，新加坡将就处理犯罪所得相关罪名起诉 Megaspeed，对这家被指控协助将英伟达先进 AI 芯片走私至中国的云厂商升级法律行动。",
+        "en": "The Jerusalem Post reports Singapore will charge Megaspeed with offenses linked to handling criminal proceeds, escalating legal action against the cloud firm accused of helping smuggle advanced Nvidia chips to China."
+      },
+      "why": {
+        "zh": "东南亚 AI 算力中转渠道执法升级，是观察英伟达及 AI 硬件供应链合规风险的关键事实信息（仅陈述事实，不构成投资建议）。",
+        "en": "Escalating enforcement on Southeast Asian AI-chip routing—factual risk context for Nvidia and semiconductor supply chains (facts only, not investment advice)."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "主权 AI 与机器人 · 资金动态",
+        "en": "Sovereign AI & Robotics · Funding"
+      },
+      "title": {
+        "zh": "印度 RDI 基金二期批复 121.4 亿卢比（官方公报 121.43 亿）支持 23 个深科技项目",
+        "en": "India's RDI Fund Approves ₹1,214 Crore (Official: ₹1,214.33 Cr) for 23 Deep-Tech Projects Across AI & Robotics"
+      },
+      "author": "Zest (@Zest328117)",
+      "sourceUrl": "https://x.com/Zest328117/status/2136321034961949055",
+      "summary": {
+        "zh": "帖文整理了印度 RDI 基金第二批 23 个获批项目清单（印度新闻局 PIB 官方公报确认总额 1,214.33 千万卢比，即 121.43 亿卢比，对应项目总成本 569.97 亿卢比），其中 20 个为初创企业。按帖文清单，Sarvam AI 获 25 亿卢比（AI）、Lohum 25 亿卢比（稀土磁材）、CynLr 18.9 亿卢比（抓取机器人）、Chara 10.7 亿卢比（无稀土电机）、Singularity Med-Tech 7.5 亿卢比（手术机器人）、Perceptyne 2 亿卢比（工厂人形机器人）、Exotel 1 亿卢比（印度语语音 AI）。",
+        "en": "Thread breaks down all 23 projects approved under India's second RDI Fund cohort (confirmed at ₹1,214.33 crore in PIB press release PRID 2354715 against ₹5,699.68 crore total project cost; 20 are startups). Per the post's list: Sarvam AI (₹250 cr, AI), Lohum (₹250 cr, rare-earth magnets), CynLr (₹189 cr, object-handling robots), Chara (₹107 cr, rare-earth-free motors), Singularity Med-Tech (₹75 cr, surgical robots), Perceptyne (₹20 cr, humanoid factory robots), and Exotel (₹10 cr, Indian-language voice AI)."
+      },
+      "why": {
+        "zh": "同时覆盖基础大模型、语音 AI、人形机器人与无稀土电机等核心环节，展示了美国与中国之外的新兴市场国家级资本投入方向（仅陈述事实，不构成投资建议）。",
+        "en": "Spans foundation models, voice AI, humanoid factory robots, and rare-earth-free motors—showing where sovereign deep-tech capital outside the US and China is flowing (facts only)."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "供应链宏观 · 稀土资源",
+        "en": "Supply Chain Macro · Rare Earths"
+      },
+      "title": {
+        "zh": "路透社：日本计划斥资 23 亿美元在偏远太平洋岛屿推进稀土开发",
+        "en": "Reuters: Japan Plans $2.3 Billion Rare Earth Push at Remote Pacific Island"
+      },
+      "author": "Reuters (@Reuters)",
+      "sourceUrl": "https://x.com/Reuters/status/2136326187811049812",
+      "summary": {
+        "zh": "路透社报道，日本计划投入 23 亿美元在偏远太平洋岛屿推进稀土开发计划，该帖发布 20 分钟内即获逾 2 万次浏览。",
+        "en": "Reuters reports Japan plans a $2.3 billion rare earth development push at a remote Pacific island—pulling over 20,000 views within 20 minutes of posting."
+      },
+      "why": {
+        "zh": "稀土是人形机器人电机与执行器永磁体的关键上游原料，日本的供应链多元化投入为观察 ROBT / KOID / 562500 等机器人板块提供上游宏观背景（仅陈述事实，不构成投资建议）。",
+        "en": "Rare earths are critical upstream inputs for humanoid robot motors and actuators—factual supply-chain diversification context for ROBT, KOID, and 562500 (facts only)."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
