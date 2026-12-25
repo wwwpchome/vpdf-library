@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "2026-12-25-0617-x-top5",
+  "createdAt": "2026-12-25T13:17:07.491Z",
+  "dateLabel": {
+    "zh": "2026年12月25日 05:17 - 06:17 MST（12:17-13:17 UTC）",
+    "en": "Dec 25, 5:17 AM - 6:17 AM MST"
+  },
+  "title": {
+    "zh": "X 平台每小时 Top 5 精选",
+    "en": "Hourly Top 5 X Posts"
+  },
+  "subtitle": {
+    "zh": "16 个 AI 智能体与 ROS 机器人开源仓库 · Vela 本地 Windows 开源大模型应用发布 · 1.1 MB 双语离线语音模型 Sakhiya 2 Lite · Kling 4.5 Preview 登顶视频榜单 · Chelsea Finn 等发布多形态机器人操作新论文",
+    "en": "16 open-source AI agent & ROS robotics repos · Vela local Windows app for open-weight models · 1.1 MB CPU-only bilingual TTS Sakhiya 2 Lite · Kling 4.5 Preview #1 on Artificial Analysis · Scaling Embodiments for Robot Manipulation paper"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "统计窗口：2026年12月25日 05:17 - 06:17 MST（12:17-13:17 UTC），严格筛选自过去 1 小时内的真实原帖，每条主题仅选一条，并剔除历史已推送链接。",
+    "en": "Window: Dec 25, 5:17 AM - 6:17 AM MST (2026-12-25T12:17:07Z - 2026-12-25T13:17:07Z), strictly selected from original posts in the last 1 hour, one post per story, and deduplicated against earlier issues."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "AI 智能体 · 开源机器人",
+        "en": "AI Agents · Open-Source Robotics"
+      },
+      "title": {
+        "zh": "16 个连接 AI 智能体与 ROS、CAD 及仿真器的开源机器人项目合集",
+        "en": "16 open-source GitHub repos connecting AI agents to ROS, CAD tools, and robotics simulators"
+      },
+      "author": "ARVEN (@ArvenMind)",
+      "sourceUrl": "https://x.com/ArvenMind/status/2136440281561993347",
+      "summary": {
+        "zh": "ARVEN 整理了 16 个从提示词到电机控制的开源机器人仓库，涵盖自然语言交互、决策推理、CAD 设计与训练仿真四个环节，包含 robotmcp/ros-mcp-server、nasa-jpl/rosa 和 RobotecAI/rai 等项目。",
+        "en": "ARVEN compiled 16 open-source repositories spanning four stages of agent-driven robotics—talking to robots, reasoning, CAD design, and training—including robotmcp/ros-mcp-server, nasa-jpl/rosa, and RobotecAI/rai."
+      },
+      "why": {
+        "zh": "一站式梳理 AI 智能体、MCP 与 ROS 机器人开发的开源生态，便于跟踪具身智能软件栈演进。",
+        "en": "Directly bridges AI agents, MCP, and ROS-based robotics in one open-source reference list for embodied AI workflows."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "开源权重 · 本地部署",
+        "en": "Open-Weight Models · Local AI"
+      },
+      "title": {
+        "zh": "免费 Windows 本地开源大模型应用 Vela 正式公开发布",
+        "en": "Vela launches as a free Windows app for running large open-weight AI models locally"
+      },
+      "author": "Blueorbit (@blue0orbit)",
+      "sourceUrl": "https://x.com/blue0orbit/status/2136441495875911836",
+      "summary": {
+        "zh": "开发者 Blueorbit 公开发布免费 Windows 应用 Vela（github.com/blue0orbit/vela），支持无账号、纯离线本地运行大型开源权重模型；作者实测 Qwen4-35B-A3B 在单张 RTX 3080 上最高可达 364 tok/s，在 16 GB RTX 4090 笔记本上达 236 tok/s。",
+        "en": "Developer Blueorbit publicly released Vela (github.com/blue0orbit/vela), a free offline Windows app for running large open-weight models with no account or cloud, reporting up to 364 tok/s on Qwen4-35B-A3B on an RTX 3080 and 236 tok/s on a 16 GB RTX 4090 laptop."
+      },
+      "why": {
+        "zh": "来自开发者的一手发布，降低了在消费级 NVIDIA RTX 显卡的 Windows 电脑上高速运行开源大模型的门槛。",
+        "en": "Primary-source release bringing high-speed local open-weight inference to consumer NVIDIA RTX Windows PCs."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "AI 语音 · 轻量双语 TTS",
+        "en": "Voice AI · Lightweight Bilingual TTS"
+      },
+      "title": {
+        "zh": "开源 1.1 MB 双语语音模型 Sakhiya 2 Lite 发布，无需 GPU 即可运行",
+        "en": "Sakhiya 2 Lite Bilingual: a 1.1 MB (~1M-parameter) CPU-only bilingual voice model"
+      },
+      "author": "Nikit Hamal (@iamnikithamal)",
+      "sourceUrl": "https://x.com/iamnikithamal/status/2136442838997217769",
+      "summary": {
+        "zh": "开发者 Nikit Hamal 开源了 Sakhiya 2 Lite Bilingual（github.com/NikitHamal/Sakhiya），模型体积仅 1.1 MB、参数量约 100 万，无需显卡即可在单句内自然切换尼泊尔语与英语进行语音合成。",
+        "en": "Developer Nikit Hamal open-sourced Sakhiya 2 Lite Bilingual (github.com/NikitHamal/Sakhiya), an approximately 1-million-parameter, 1.1 MB voice synthesis model that speaks Nepali and English—even within the same sentence—without needing a GPU."
+      },
+      "why": {
+        "zh": "一手开源 TTS 案例，展示了超轻量、纯 CPU 双语语音合成的实用化趋势，适合关注轻量级 AI 播报与配音工具。",
+        "en": "Primary-source open-source TTS demo showing how tiny, CPU-friendly bilingual voice models are becoming practical for lightweight narration workflows."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "AI 视频 · 榜单动态",
+        "en": "AI Video · Benchmarks"
+      },
+      "title": {
+        "zh": "Kling 4.5 Preview 登顶 Artificial Analysis AI 视频榜单第一",
+        "en": "Kling 4.5 Preview takes #1 on the Artificial Analysis AI video leaderboard"
+      },
+      "author": "Doreen (@dee_naliaks)",
+      "sourceUrl": "https://x.com/dee_naliaks/status/2136443122477654092",
+      "summary": {
+        "zh": "帖文指出，在竞争激烈的 AI 视频赛道中，Kling 已连续多代模型登顶 Artificial Analysis 榜单第一，最新一代 Kling 4.5 Preview 再次拿下榜首位置。",
+        "en": "Doreen noted that amid intense competition across AI video generators, Kling has repeatedly reached #1 on the Artificial Analysis leaderboard across multiple model generations, now doing so again with Kling 4.5 Preview."
+      },
+      "why": {
+        "zh": "有助于跟踪头部 AI 视频模型的最新评测排名，为制作 AI 新闻视频与 YouTube Shorts 提供选型参考。",
+        "en": "Helpful benchmark signal for tracking top-performing AI video tools when producing AI news videos and YouTube Shorts."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "具身智能 · 机器人研究",
+        "en": "Embodied AI · Robotics Research"
+      },
+      "title": {
+        "zh": "Chelsea Finn 等发布新论文《Scaling Embodiments for Robot Manipulation》",
+        "en": "New arXiv paper: Scaling Embodiments for Robot Manipulation by Chelsea Finn et al."
+      },
+      "author": "Robotics Papers (@OWW)",
+      "sourceUrl": "https://x.com/OWW/status/2136444604706628075",
+      "summary": {
+        "zh": "Robotics Papers 分享了最新上线的 arXiv 论文《Scaling Embodiments for Robot Manipulation》（arXiv:2612.31577），作者包括 Bo Ai、Shresth Grover、Anirudha Majumdar、Dhruv Shah、Chelsea Finn 等多位知名具身智能研究者。",
+        "en": "Robotics Papers surfaced the newly posted arXiv paper 'Scaling Embodiments for Robot Manipulation' (arXiv:2612.31577) by Bo Ai, Shresth Grover, Anirudha Majumdar, Dhruv Shah, Chelsea Finn, and collaborators across cs.RO, cs.AI, and cs.LG."
+      },
+      "why": {
+        "zh": "来自顶尖机器人研究团队的一手论文，聚焦多形态具身扩展对机器人通用操作能力的提升。",
+        "en": "Highlights fresh primary research from leading robotics labs on scaling diverse robot embodiments for generalizable manipulation."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
