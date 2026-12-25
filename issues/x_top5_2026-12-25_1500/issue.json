@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "2026-12-25-0818-x-top5",
+  "createdAt": "2026-12-25T15:18:45.126Z",
+  "dateLabel": {
+    "zh": "2026年12月25日 07:18 - 08:18 MST（14:18-15:18 UTC）",
+    "en": "Dec 25, 7:18 AM - 8:18 AM MST"
+  },
+  "title": {
+    "zh": "X 平台每小时 Top 5 精选",
+    "en": "Hourly Top 5 X Posts"
+  },
+  "subtitle": {
+    "zh": "ICLR 2027 单卡 2 小时记忆世界模型 · 智元机器人运动演示与环境交互瓶颈 · DeepMind 拆解 Gemini 语音与 Live API · 端侧推理与物理 AI 深度梳理 · Momentic MCP 助力 Claude Code 端到端验收",
+    "en": "ICLR 2027 2-hour visual memory world model · AGIBOT locomotion vs. environment interaction · DeepMind Gemini Audio & Live API breakdown · Local inference & physical AI deep dive · Momentic MCP E2E verification for Claude Code"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "统计窗口：2026年12月25日 07:18 - 08:18 MST（14:18-15:18 UTC），严格筛选自过去 1 小时内的真实原帖，每条主题仅选一条，并剔除历史已推送链接。",
+    "en": "Window: Dec 25, 7:18 AM - 8:18 AM MST (2026-12-25T14:18:00Z - 2026-12-25T15:18:45Z), strictly selected from original posts in the last 1 hour, one post per story, and deduplicated against earlier issues."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "世界模型 · AI 视频生成",
+        "en": "World Models · AI Video"
+      },
+      "title": {
+        "zh": "ICLR 2027 新论文将视频世界模型视觉记忆从分钟级拓展至近 2 小时",
+        "en": "ICLR 2027 paper pushes video world-model visual memory to nearly 2 hours on a single GPU"
+      },
+      "author": "Kfir Aberman (@AbermanKfir)",
+      "sourceUrl": "https://x.com/AbermanKfir/status/2136471821952405995",
+      "summary": {
+        "zh": "研究者 Kfir Aberman 发布了团队的 ICLR 2027 视频世界模型研究成果：通过专为长程视觉记忆设计的表征方法，将世界模型的视觉记忆从分钟级扩展到近 2 小时，支持空间一致的旧场景回访，并在单张 GPU 上实现实时生成。",
+        "en": "Researcher Kfir Aberman shared his team's ICLR 2027 video world-model work, extending visual memory from minutes to nearly 2 hours with spatially consistent scene revisits and real-time generation on a single GPU."
+      },
+      "why": {
+        "zh": "单卡实时、小时级一致性的视觉世界模型既是 AI 视频生成的重要突破，也是具身智能与机器人空间记忆的关键底层技术。",
+        "en": "Single-GPU real-time world models with multi-hour spatial consistency directly advance both AI video generation and embodied-AI memory for robotics."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "人形机器人 · 产业洞察",
+        "en": "Humanoid Robotics · Industry Analysis"
+      },
+      "title": {
+        "zh": "智元机器人最新运动演示引发讨论：为何后空翻比环境交互更容易",
+        "en": "AGIBOT's latest locomotion demo highlights why humanoid acrobatics outpace real-world interaction"
+      },
+      "author": "Andreas Klinger (@andreasklinger)",
+      "sourceUrl": "https://x.com/andreasklinger/status/2136476449158664244",
+      "summary": {
+        "zh": "欧洲科技投资人 Andreas Klinger 转发了智元机器人（AGIBOT）最新的高难度运动控制演示视频，并指出当前机器人发展的反直觉现象：像后空翻这类只需感知自身状态与姿态调整的杂技动作已相对容易，而与外部非结构化环境稳定交互才是真正的难点。",
+        "en": "Tech investor Andreas Klinger shared AGIBOT's latest locomotion demo video and noted a counterintuitive split in robotics: self-contained acrobatic balancing like backflips is surprisingly reliable without reasoning, while dependable interaction with external environments remains the real bottleneck."
+      },
+      "why": {
+        "zh": "在跟踪人形机器人头部厂商以及 562500、ROBT、KOID 等机器人 ETF 时，有助于区分炫技演示与真实商业落地能力。",
+        "en": "Useful factual lens for separating flashy humanoid demos from real-world commercial readiness when tracking robotics companies and ETFs like 562500, ROBT, and KOID."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "AI 语音工具 · 智能体架构",
+        "en": "AI Voice Tools · Agent Architecture"
+      },
+      "title": {
+        "zh": "DeepMind 音频团队拆解 Gemini 语音与 Live API：为何叠加推理模型反而降低盲测好感度",
+        "en": "DeepMind audio breakdown: why adding a reasoning model hurt Gemini Live voice-agent blind scores"
+      },
+      "author": "Corey J. Gallon (@CoreyGallon)",
+      "sourceUrl": "https://x.com/CoreyGallon/status/2136469668948799735",
+      "summary": {
+        "zh": "AI 工程作者 Corey J. Gallon 梳理了 Google DeepMind 音频开发者体验负责人 @thorwebdev 对 Gemini 音频技术栈的完整分享：在盲测中，后台挂载推理模型的 Gemini 3.8 Live 扩展思考版反而低于普通版；同时涵盖 Gemini 3.5 智能转写、Gemini 3.8 Flash / Lite TTS（千余音色与多角色对话）、AI Studio 自定义音色、97 种语言实时 WebSocket API 以及 Lyria 3 / 3.5 音乐生成。",
+        "en": "AI engineer Corey J. Gallon broke down Google DeepMind's @thorwebdev talk on the Gemini audio stack: blind arena users preferred plain Gemini 3.8 Live over the extended-thinking variant due to background-reasoning orchestration, alongside updates on Gemini 3.5 Transcribe, Gemini 3.8 Flash/Lite TTS (1,000+ voices, multi-speaker dialogue), custom voice design, 97-language Live WebSocket API, and Lyria 3/3.5 music generation."
+      },
+      "why": {
+        "zh": "对打造 AI 新闻双语播报、YouTube Shorts 配音与实时语音智能体而言，这是一份兼顾延迟、可控性与音色定制的一线实操参考。",
+        "en": "Directly applicable to AI news narration, YouTube Shorts voiceovers, and real-time voice agents, clarifying cascade vs. native audio tradeoffs and TTS options."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "端侧推理 · 物理 AI",
+        "en": "Local Inference · Physical AI"
+      },
+      "title": {
+        "zh": "vLLM 社区工程师深度长文：从云端算力走向端侧推理、边缘 AI 与物理 AI",
+        "en": "vLLM/AIBrix engineer publishes Part 2 deep dive on local inference, edge AI, and physical AI"
+      },
+      "author": "Saylee (@say_lee_x)",
+      "sourceUrl": "https://x.com/say_lee_x/status/2136467797693907222",
+      "summary": {
+        "zh": "vLLM 生态工程师 Saylee 发布系列长文第二篇：继第一篇梳理云端芯片、算力基建、大模型厂商与主权 AI 之后，本篇进一步聚焦贴近终端用户的本地/端侧推理、边缘 AI 与物理 AI 生态。",
+        "en": "vLLM/AIBrix inference engineer Saylee published Part 2 of her AI infrastructure series, shifting from cloud chips, compute, model labs, and sovereign AI to on-device/local inference, edge AI, and physical AI."
+      },
+      "why": {
+        "zh": "将本地显卡推理与物理 AI 产业脉络串联起来，既贴合你的本地算力实践，也为观察 AI 与机器人软硬件板块提供结构化视角。",
+        "en": "Connects local GPU inference with the broader edge and physical-AI stack—relevant both to running models locally and to tracking AI/robotics sector themes."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "AI 编程智能体 · MCP 工具",
+        "en": "AI Coding Agents · MCP Tooling"
+      },
+      "title": {
+        "zh": "Momentic 发布 Claude Code 专属 MCP：让编程智能体像真实用户一样端到端验收应用",
+        "en": "Momentic ships MCP server so Claude Code can run real end-to-end verification on web, iOS, and Android"
+      },
+      "author": "wei-wei (@wuweiweiwu)",
+      "sourceUrl": "https://x.com/wuweiweiwu/status/2136477094246780934",
+      "summary": {
+        "zh": "Momentic 团队成员 wei-wei 指出，给编程智能体最有价值的能力是端到端自我验证——从代码分支启动应用、管理员登录、邀请成员并在新会话中核对权限边界；团队已推出 `npx momentic install-mcp --client claude-code`，支持 Claude Code 在 Web、iOS 与 Android 上自动跑通完整用户流程。",
+        "en": "Momentic builder wei-wei shared their MCP integration (`npx momentic install-mcp --client claude-code`) that lets Claude Code verify its own changes end-to-end like a real user—booting the branch, logging in as admin, inviting a teammate, and checking role permissions across web, iOS, and Android."
+      },
+      "why": {
+        "zh": "为自动化构建 AI 视频工具、网页或 X API 应用提供了闭环验收思路，减少编程智能体“改完代码却没测通流程”的返工。",
+        "en": "Practical MCP workflow for giving coding agents closed-loop E2E verification when building automation pipelines, web apps, or X API tools."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
