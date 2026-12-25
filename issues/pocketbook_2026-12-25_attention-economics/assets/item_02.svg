@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img">
+  <rect width="800" height="420" fill="#0f172a"/>
+  <rect x="24" y="24" width="752" height="372" rx="20" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="56" y="90" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="22" font-weight="700">口袋书 · Pocketbook 01 · 注意力经济学</text>
+  <text x="56" y="175" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="30" font-weight="700">第二章　大脑里的老虎机</text>
+  <text x="56" y="225" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="20">Chapter 2 · The Slot Machine in Your Pocket</text>
+  <text x="56" y="350" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">信息过载时代的注意力经济学 · Attention Economics</text>
+  <rect x="580" y="120" width="130" height="180" rx="14" fill="none" stroke="#f472b6" stroke-width="6"/><text x="645" y="232" text-anchor="middle" fill="#f472b6" font-size="60" font-family="monospace">7 7 7</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img">
+  <rect width="800" height="420" fill="#0f172a"/>
+  <rect x="24" y="24" width="752" height="372" rx="20" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="56" y="90" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="22" font-weight="700">口袋书 · Pocketbook 01 · 注意力经济学</text>
+  <text x="56" y="175" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="30" font-weight="700">第三章　为什么“刷手机休息”反而更累？</text>
+  <text x="56" y="225" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="20">Chapter 3 · Why a Scrolling Break Leaves You More Tired</text>
+  <text x="56" y="350" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">信息过载时代的注意力经济学 · Attention Economics</text>
+  <circle cx="645" cy="210" r="80" fill="none" stroke="#34d399" stroke-width="6"/><line x1="645" y1="210" x2="645" y2="150" stroke="#34d399" stroke-width="6"/><line x1="645" y1="210" x2="690" y2="230" stroke="#34d399" stroke-width="6"/>
+</svg>

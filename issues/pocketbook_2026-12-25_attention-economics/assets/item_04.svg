@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img">
+  <rect width="800" height="420" fill="#0f172a"/>
+  <rect x="24" y="24" width="752" height="372" rx="20" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="56" y="90" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="22" font-weight="700">口袋书 · Pocketbook 01 · 注意力经济学</text>
+  <text x="56" y="175" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="30" font-weight="700">第四章　算法真正优化的不是快乐，而是停留</text>
+  <text x="56" y="225" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="20">Chapter 4 · What Algorithms Optimize Isn't Happiness. It's Time Spent.</text>
+  <text x="56" y="350" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">信息过载时代的注意力经济学 · Attention Economics</text>
+  <polyline points="570,270 610,220 650,245 720,150" fill="none" stroke="#fb7185" stroke-width="7"/><circle cx="720" cy="150" r="10" fill="#fb7185"/>
+</svg>
