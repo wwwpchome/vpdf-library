@@ -1,0 +1,167 @@
+{
+  "format": "standard",
+  "schema_version": 2,
+  "id": "standard",
+  "createdAt": "2027-01-02T21:21:21+00:00",
+  "dateLabel": {
+    "zh": "2027年1月2日 · 13:15 MST–14:15 MST（20:15 UTC–21:15 UTC）",
+    "en": "Jan 2, 2027 · 1:15 PM MST – 2:15 PM MST (20:15–21:15 UTC)"
+  },
+  "title": {
+    "zh": "X 每小时 Top 5 精选（2027-01-02 14:15 MST）",
+    "en": "X Hourly Top 5 Digest (Jan 2, 2027 · 2:15 PM MST)"
+  },
+  "subtitle": {
+    "zh": "Fluid Tiny 语音模型 · Anthropic 研究限制 · Dory 2.0 新检查点 · StickRUA 人形机器人 · 欧盟 AI 版权",
+    "en": "Fluid Tiny speech model · Anthropic research restrictions · New Dory 2.0 checkpoint · StickRUA humanoid motions · EU AI copyright"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "note": {
+    "zh": "统计窗口：2027年1月2日 13:15 至 14:15 MST（2027-01-02T20:15:46Z - 2027-01-02T21:15:46Z）。",
+    "en": "Window: Jan 2, 1:15 PM–2:15 PM MST (2027-01-02T20:15:46Z - 2027-01-02T21:15:46Z)."
+  },
+  "theme": {
+    "accent": "#0ea5e9",
+    "paper": "#f8fafc"
+  },
+  "items": [
+    {
+      "id": "item_01",
+      "rank": 1,
+      "category": {
+        "zh": "人工智能 · 语音",
+        "en": "AI · voice"
+      },
+      "title": {
+        "zh": "FluidVoice 发布 35MB 开放权重语音模型 Fluid Tiny",
+        "en": "FluidVoice introduces Fluid Tiny, a 35MB open-weights speech model"
+      },
+      "author": "FluidVoice (@FluidVoiceApp)",
+      "sourceUrl": "https://x.com/FluidVoiceApp/status/2139468095991472501",
+      "summary": {
+        "zh": "FluidVoice 发布了 Fluid Tiny，这是一个 35MB 的语音转文字模型，用于日常设备上的语音听写，并于当天开放了权重。该公司称，它修改了 Telegram 的 TinyASR，训练时间不到一天，将错误数从每 100 个词 14.7 个降至 7.4 个。FluidVoice 表示，在七个公开 OpenASR 基准测试中，该模型的平均表现超过 Whisper large-v3、Mistral Voxtral Mini 和 Meta omniASR。",
+        "en": "FluidVoice introduced Fluid Tiny, a 35MB speech-to-text model for dictation on everyday devices, with open weights released today. The company says it modified Telegram's TinyASR and trained the model for just under a day, cutting errors from 14.7 to 7.4 per 100 words. FluidVoice says it beats Whisper large-v3, Mistral Voxtral Mini, and Meta omniASR on average across seven public OpenASR benchmarks."
+      },
+      "why": {
+        "zh": "小型开放语音转文字模型有助于在普通设备上为 AI 新闻视频和 YouTube Shorts 生成字幕。",
+        "en": "A small, open speech-to-text model could help generate captions for AI news videos and YouTube Shorts on everyday hardware."
+      },
+      "illustration": "assets/item_01.svg",
+      "audio": {
+        "en": "audio/item_01_en.mp3",
+        "zh": "audio/item_01_zh.mp3"
+      }
+    },
+    {
+      "id": "item_02",
+      "rank": 2,
+      "category": {
+        "zh": "人工智能 · 行业竞争",
+        "en": "AI · industry competition"
+      },
+      "title": {
+        "zh": "Anthropic 限制 AI 研究功能，OpenAI 迎来机会",
+        "en": "Anthropic's AI research restrictions give OpenAI an opening"
+      },
+      "author": "The Information (@theinformation)",
+      "sourceUrl": "https://x.com/theinformation/status/2139459218784624800",
+      "summary": {
+        "zh": "The Information 报道称，Anthropic 新近限制了 Claude 协助 AI 研究的能力，令开发者感到不满，OpenAI 因此有机会争取这些开发者。一些公司正考虑改用 OpenAI 或 Google 的模型，而此时 OpenAI 正在为可能于春季进行的 IPO 做准备。",
+        "en": "The Information reports that OpenAI has a chance to win over developers frustrated by Anthropic's new restrictions on Claude's ability to help with AI research. Some companies are considering switching to OpenAI or Google models, just as OpenAI prepares for a possible spring IPO."
+      },
+      "why": {
+        "zh": "对编程和研究智能体的限制，可能影响开发者和企业对 AI 实验室的选择。",
+        "en": "Restrictions on coding and research agents could shift which AI lab developers and companies choose."
+      },
+      "illustration": "assets/item_02.svg",
+      "audio": {
+        "en": "audio/item_02_en.mp3",
+        "zh": "audio/item_02_zh.mp3"
+      }
+    },
+    {
+      "id": "item_03",
+      "rank": 3,
+      "category": {
+        "zh": "人工智能 · 开放权重模型",
+        "en": "AI · open-weight models"
+      },
+      "title": {
+        "zh": "新的 Dory 2.0 检查点将所需循环次数减半",
+        "en": "New Dory 2.0 checkpoint cuts the loops needed in half"
+      },
+      "author": "Mariusz Kurman (@mkurman88)",
+      "sourceUrl": "https://x.com/mkurman88/status/2139467025567416696",
+      "summary": {
+        "zh": "Mariusz Kurman 宣布发布 NVIDIA Nemotron Dory2.0-4B 新检查点的权重。他的团队未能将模型减少到一次循环，但他说，新检查点循环两次时，表现接近原版 Dory 循环四次。",
+        "en": "Mariusz Kurman announced weights for a new checkpoint of NVIDIA's Nemotron Dory2.0-4B. His team could not get the model down to one loop, but he says that with two loops the new checkpoint nearly matched the original Dory running four loops."
+      },
+      "why": {
+        "zh": "减少重复计算，让小型开放权重模型更适合在本地运行，包括使用消费级 GPU。",
+        "en": "Reducing repeated computation makes a small open-weight model more practical to run locally, including on consumer GPUs."
+      },
+      "illustration": "assets/item_03.svg",
+      "audio": {
+        "en": "audio/item_03_en.mp3",
+        "zh": "audio/item_03_zh.mp3"
+      }
+    },
+    {
+      "id": "item_04",
+      "rank": 4,
+      "category": {
+        "zh": "机器人 · 具身智能",
+        "en": "Robotics · embodied AI"
+      },
+      "title": {
+        "zh": "StickRUA 让推理模型编写人形机器人动作程序",
+        "en": "StickRUA uses a reasoning model to write humanoid motion programs"
+      },
+      "author": "cyborgsnews (@cyborgsnews)",
+      "sourceUrl": "https://x.com/cyborgsnews/status/2139469318890934655",
+      "summary": {
+        "zh": "Cyborgs News 报道称，StickRUA 可以让推理模型为人形机器人编写火柴人动作程序。研究人员报告称，它在实体 AGIBOT X2 上的成功率为 83.1%。在真实硬件上，物体交互和多阶段任务的表现最弱。",
+        "en": "Cyborgs News reports that StickRUA lets a reasoning model write stick-figure motion programs for humanoid robots. Its authors report an 83.1% success rate on a physical AGIBOT X2. Object interaction and multi-stage tasks were the weakest areas on real hardware."
+      },
+      "why": {
+        "zh": "这是推理模型控制实体人形机器人的一次具体测试，也指出了目前仍然限制它们的任务。",
+        "en": "It is a concrete test of reasoning models controlling physical humanoids, and it identifies the tasks that still limit them."
+      },
+      "illustration": "assets/item_04.svg",
+      "audio": {
+        "en": "audio/item_04_en.mp3",
+        "zh": "audio/item_04_zh.mp3"
+      }
+    },
+    {
+      "id": "item_05",
+      "rank": 5,
+      "category": {
+        "zh": "人工智能 · 版权与创作者",
+        "en": "AI · copyright and creators"
+      },
+      "title": {
+        "zh": "创作者团体要求 AI 公司先征得许可",
+        "en": "Creator groups want AI companies to ask permission first"
+      },
+      "author": "TNW (@thenextweb)",
+      "sourceUrl": "https://x.com/thenextweb/status/2139462978999054685",
+      "summary": {
+        "zh": "The Next Web 报道称，OpenAI 和 Google 可能需要在欧盟付费。不过，创作者团体希望，在欧盟的任何付费安排之前，AI 公司必须先征得许可。",
+        "en": "The Next Web reports that OpenAI and Google may have to make payments in the EU. Creator groups, however, want AI companies to ask for permission before any EU payment arrangement."
+      },
+      "why": {
+        "zh": "欧盟的版权决定可能影响制作视频所用的 AI 工具，以及发布 AI 生成内容的创作者的权利。",
+        "en": "EU copyright decisions could affect both the AI tools used to make videos and the rights of people publishing AI-generated content."
+      },
+      "illustration": "assets/item_05.svg",
+      "audio": {
+        "en": "audio/item_05_en.mp3",
+        "zh": "audio/item_05_zh.mp3"
+      }
+    }
+  ]
+}
